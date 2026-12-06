@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Учебное задание: интерактивный элемент на Flexbox.">
+    <meta name="description" content="Учебное задание: интерактивный элемент на Flexbox.">
 
     <title>Задание № 3 — Flexbox</title>
 
@@ -27,15 +25,9 @@
 
             <nav class="site-nav" aria-label="Основная навигация">
                 <ul class="nav-list">
-                    <li>
-                        <a href="index.html">Главная</a>
-                    </li>
-                    <li>
-                        <a href="task1.html">Задание № 1</a>
-                    </li>
-                    <li>
-                        <a href="task3.html" aria-current="page">Задание № 3</a>
-                    </li>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="task1.html">Задание № 1</a></li>
+                    <li><a href="task3.html" aria-current="page">Задание № 3</a></li>
                     <li><a href="task4.html">Задание № 4</a></li>
                 </ul>
             </nav>
@@ -45,9 +37,7 @@
     <main class="container main-content">
         <section class="page-intro">
             <p class="eyebrow">Задание № 3. Вариант 1</p>
-
             <h1>Flexbox: принц и лягушка</h1>
-
             <p class="hero-description">
                 Изменение состояния элемента при наведении и нажатии.
             </p>
@@ -59,52 +49,24 @@
             <div class="flex-task-layout">
                 <figure class="flex-task-figure">
 
-                    <!-- Флажок хранит состояние: включён или выключен. -->
-                    <input
-                        class="fairy-toggle"
-                        type="checkbox"
-                        id="fairy-toggle"
-                    >
+                    
+                    <input class="fairy-toggle" type="checkbox" id="fairy-toggle">
 
-                    <!-- Нажатие на label переключает связанный с ним флажок. -->
+                  
                     <label class="fairy-flex" for="fairy-toggle">
 
-                        <span class="fairy-prince">
-                            <img
-                                src="images/prince.png"
-                                alt="Принц"
-                                draggable="false"
-                            >
-                        </span>
+                        <img class="fairy-prince" src="images/prince.png" alt="Принц">
 
                         <span class="fairy-partner">
-                            <img
-                                class="fairy-frog"
-                                src="images/frog.png"
-                                alt=""
-                                draggable="false"
-                            >
-
-                            <span class="fairy-princess">
-                                <img
-                                    src="images/princess.png"
-                                    alt=""
-                                    draggable="false"
-                                >
-                            </span>
+                            <img class="fairy-frog" src="images/frog.png" alt="">
+                            <img class="fairy-princess" src="images/princess.png" alt="">
                         </span>
 
                         <span class="fairy-question">Ты кто?</span>
                         <span class="fairy-answer">Принцесса</span>
-
-                        <span class="fairy-control-text">
-                            Превратить лягушку в принцессу
-                        </span>
                     </label>
 
-                    <figcaption>
-                        Размер элемента: 200 × 200 px
-                    </figcaption>
+                    <figcaption>Размер элемента: 200 × 200 px</figcaption>
                 </figure>
 
                 <div class="flex-task-description">
@@ -112,13 +74,11 @@
                         Наведи указатель на рисунок:
                         лягушка появится и приблизится к принцу.
                     </p>
-
                     <p>
                         Нажми на рисунок:
                         вместо лягушки появится принцесса,
                         а весь элемент повернётся и вернётся обратно.
                     </p>
-
                     <p>
                         На телефоне достаточно коснуться рисунка.
                     </p>
@@ -140,6 +100,5 @@
             <a href="index.html">На главную →</a>
         </div>
     </footer>
-
 </body>
 </html>
