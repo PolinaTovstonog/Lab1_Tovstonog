@@ -26,6 +26,7 @@
     position: absolute; 
     cursor: move; 
     user-select: none; 
+    touch-action: none;
 } 
 
 
